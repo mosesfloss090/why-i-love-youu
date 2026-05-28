@@ -1,0 +1,102 @@
+body{
+margin:0;
+font-family:cursive;
+overflow-x:hidden;
+text-align:center;
+color:white;
+}
+
+.pink-page{
+background:linear-gradient(to bottom,#ff9ecf,#ff69b4);
+}
+
+.red-page{
+background:linear-gradient(to bottom,#ff4d6d,#ff758f);
+}
+
+.bright-page{
+background:linear-gradient(to bottom,#ffb6c1,#ff85a2);
+}
+
+header{
+padding:20px;
+background:rgba(255,255,255,0.15);
+}
+
+h1{
+font-size:45px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin:10px;
+padding:10px 20px;
+background:pink;
+border-radius:20px;
+}
+
+.hero{
+padding:30px;
+}
+
+.hero p{
+font-size:22px;
+max-width:800px;
+margin:auto;
+padding:20px;
+background:rgba(255,255,255,0.15);
+border-radius:20px;
+}
+
+.cute-img{
+width:300px;
+max-width:90%;
+border-radius:20px;
+margin:20px;
+}
+
+.media{
+width:350px;
+max-width:90%;
+border-radius:20px;
+margin:20px;
+}
+
+.hearts::before{
+content:"💖 💕 ❤️ 💘";
+position:fixed;
+font-size:35px;
+width:100%;
+animation:floatHearts 10s linear infinite;
+opacity:0.6;
+}
+
+@keyframes floatHearts{
+0%{transform:translateY(100%);}
+100%{transform:translateY(-120%);}
+}
+
+.waterdrops::before{
+content:"💧 💧 💧 💧";
+position:fixed;
+font-size:30px;
+width:100%;
+animation:drops 12s linear infinite;
+opacity:0.5;
+}
+
+@keyframes drops{
+0%{transform:translateY(-100%);}
+100%{transform:translateY(120%);}
+}
+
+.music-links a{
+display:inline-block;
+padding:15px 25px;
+background:#ff69b4;
+border-radius:20px;
+color:white;
+text-decoration:none;
+margin:20px;
+}
